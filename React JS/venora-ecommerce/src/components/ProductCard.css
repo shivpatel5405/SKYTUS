@@ -1,0 +1,158 @@
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-light);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-elevated);
+}
+
+.product-media {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background-color: var(--color-ivory-soft);
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.06);
+}
+
+.product-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-sand);
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  letter-spacing: 0.2em;
+  color: var(--color-espresso);
+}
+
+.product-badge {
+  position: absolute;
+  top: 0.85rem;
+  left: 0.85rem;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.badge-new {
+  background-color: var(--color-espresso);
+  color: var(--color-white);
+}
+
+.badge-bestseller {
+  background-color: var(--color-white);
+  color: var(--color-espresso);
+  border: 1px solid var(--color-sand);
+}
+
+.wishlist-btn {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.92);
+  color: var(--color-espresso);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-subtle);
+  transition:
+    background-color var(--transition-base),
+    color var(--transition-base),
+    transform var(--transition-base);
+}
+
+.wishlist-btn:hover {
+  transform: scale(1.06);
+  background-color: var(--color-white);
+}
+
+.wishlist-btn.is-wishlisted {
+  color: var(--color-champagne-dark);
+}
+
+.product-body {
+  padding: 1.2rem 1.2rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.product-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.45rem;
+}
+
+.product-category {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-taupe);
+}
+
+.product-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.76rem;
+  color: var(--color-champagne-dark);
+}
+
+.product-name {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--color-espresso);
+  margin-bottom: 0.5rem;
+  line-height: 1.25;
+}
+
+.product-pricing {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  margin-bottom: 1.15rem;
+}
+
+.product-price {
+  font-size: 0.96rem;
+  font-weight: 500;
+  color: var(--color-espresso);
+}
+
+.product-original-price {
+  font-size: 0.85rem;
+  color: var(--color-taupe);
+  text-decoration: line-through;
+}
+
+.add-to-bag-btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 0.72rem;
+}

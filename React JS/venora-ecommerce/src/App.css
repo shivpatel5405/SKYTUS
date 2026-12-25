@@ -1,0 +1,12 @@
+/* App-level layout wrapper */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-ivory);
+  color: var(--color-espresso);
+}
+
+.app-main {
+  flex: 1;
+}

@@ -1,0 +1,114 @@
+.hero-section {
+  position: relative;
+  min-height: calc(100vh - var(--header-height));
+  min-height: clamp(540px, 84vh, 820px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: var(--color-espresso);
+}
+
+.hero-bg-image,
+.hero-fallback-bg,
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-bg-image {
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.hero-fallback-bg {
+  background: linear-gradient(135deg, #3b352e 0%, #26231f 55%, #4a4036 100%);
+}
+
+.hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(24, 21, 18, 0.72) 0%,
+    rgba(24, 21, 18, 0.48) 52%,
+    rgba(24, 21, 18, 0.2) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding-block: 4rem;
+}
+
+.hero-text-box {
+  max-width: 600px;
+}
+
+.hero-eyebrow {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--color-sand);
+  margin-bottom: 1.1rem;
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.75rem, 6vw, 4.65rem);
+  font-weight: 500;
+  line-height: 1.06;
+  color: var(--color-white);
+  margin-bottom: 1.35rem;
+}
+
+.hero-description {
+  font-size: clamp(0.95rem, 1.4vw, 1.08rem);
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 490px;
+  margin-bottom: 2.25rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.hero-btn-primary {
+  background-color: var(--color-white);
+  color: var(--color-espresso);
+  border-color: var(--color-white);
+}
+
+.hero-btn-primary:hover {
+  background-color: var(--color-champagne);
+  border-color: var(--color-champagne);
+  color: var(--color-white);
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 540px;
+    align-items: flex-end;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(24, 21, 18, 0.25) 0%,
+      rgba(24, 21, 18, 0.74) 100%
+    );
+  }
+
+  .hero-content {
+    padding-block: 3rem;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+}
