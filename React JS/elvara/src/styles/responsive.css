@@ -1,0 +1,238 @@
+/* ==========================================================================
+   ÉLVARA — Responsive Breakpoints
+   Tested targets: 1440px, 1024px, 768px, 390px, 360px
+   ========================================================================== */
+
+/* Laptop / Tablet Landscape (<= 1024px) */
+@media (max-width: 1024px) {
+  .primary-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .category-grid,
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 0.75rem;
+  }
+
+  .story-grid {
+    gap: var(--space-lg);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+
+  .footer-grid > :first-child {
+    grid-column: 1 / -1;
+    padding-bottom: var(--space-sm);
+    border-bottom: 1px solid var(--color-border-light);
+  }
+}
+
+/* Tablet Portrait (<= 768px) */
+@media (max-width: 768px) {
+  :root {
+    --header-height: 66px;
+  }
+
+  .section {
+    padding-block: var(--space-xl);
+  }
+
+  .section-header {
+    margin-bottom: var(--space-lg);
+  }
+
+  .story-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story-media {
+    max-width: 520px;
+    width: 100%;
+    margin-inline: auto;
+    aspect-ratio: 4 / 4.4;
+  }
+
+  .story-content {
+    max-width: none;
+  }
+
+  /* On touch screens, show persistent subtle add-to-bag button */
+  .product-quick-add {
+    display: none;
+  }
+
+  .product-mobile-add {
+    display: inline-flex;
+  }
+
+  .collection-banner {
+    min-height: 440px;
+  }
+
+  .banner-scrim {
+    background: linear-gradient(
+      to top,
+      rgba(36, 34, 30, 0.78) 0%,
+      rgba(36, 34, 30, 0.44) 60%,
+      rgba(36, 34, 30, 0.2) 100%
+    );
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Mobile (<= 540px) */
+@media (max-width: 540px) {
+  .announcement-bar {
+    font-size: 0.625rem;
+    letter-spacing: 0.14em;
+    padding-inline: 2.25rem;
+  }
+
+  .header-inner {
+    grid-template-columns: auto 1fr auto;
+    gap: 0.5rem;
+  }
+
+  .brand-wordmark {
+    text-align: center;
+    font-size: 1.25rem;
+    letter-spacing: 0.18em;
+  }
+
+  .icon-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero {
+    min-height: 76vh;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.125rem 0.75rem;
+  }
+
+  .category-body {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+    padding-top: 0.75rem;
+  }
+
+  .category-title {
+    font-size: 0.95rem;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem 0.75rem;
+  }
+
+  .product-name {
+    font-size: 0.9375rem;
+  }
+
+  .product-badge {
+    top: 0.5rem;
+    left: 0.5rem;
+    font-size: 0.5625rem;
+    padding: 0.25rem 0.45rem;
+  }
+
+  .product-wishlist-btn {
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 32px;
+    height: 32px;
+  }
+
+  .product-mobile-add {
+    padding: 0.6rem 0.5rem;
+    font-size: 0.625rem;
+    letter-spacing: 0.12em;
+  }
+
+  .story-pillars {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    border: none;
+    background: transparent;
+    gap: 0.75rem;
+  }
+
+  .newsletter-input {
+    border: 1px solid var(--color-border-strong);
+    background-color: var(--color-ivory-soft);
+  }
+
+  .newsletter-submit {
+    width: 100%;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .footer-legal {
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+  }
+}
+
+/* Very small mobile (<= 380px) */
+@media (max-width: 380px) {
+  .brand-wordmark {
+    font-size: 1.125rem;
+    letter-spacing: 0.14em;
+  }
+
+  .product-grid,
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}
